@@ -1,6 +1,6 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { uploadFileHandler, getFileHandler, deleteFileHandler } from './file.controller.js';
-import { IdParam } from '../../types/request.type.js';
+import type { IdParam } from '../../types/request.type.js';
 import { secured } from '../auth/auth.guard.js';
 import { Role } from '../user/user.type.js';
 

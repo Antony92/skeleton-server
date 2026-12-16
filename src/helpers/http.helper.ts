@@ -1,4 +1,4 @@
-import { SearchParams } from '../types/request.type.js';
+import type { SearchParams } from '../types/request.type.js';
 
 export const searchParamsToQuery = (params: SearchParams) => {
   const search = new URLSearchParams();

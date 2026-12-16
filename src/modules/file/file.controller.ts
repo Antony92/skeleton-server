@@ -1,5 +1,5 @@
 import type { FastifyRequest } from 'fastify';
-import { IdParam } from '../../types/request.type.js';
+import type { IdParam } from '../../types/request.type.js';
 import server from '../../server.js';
 
 export const getFileHandler = async (request: FastifyRequest<{ Params: IdParam }>) => {

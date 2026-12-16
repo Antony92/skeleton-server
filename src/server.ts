@@ -26,7 +26,7 @@ import userRoute from './modules/user/user.route.js';
 import apiKeyRoute from './modules/api-key/api-key.route.js';
 import websocketRoute from './modules/websocket/websocket.route.js';
 import swaggerOptions from './swagger.js';
-import { TypeBoxTypeProvider } from '@fastify/type-provider-typebox';
+import type { TypeBoxTypeProvider } from '@fastify/type-provider-typebox';
 import { configSchema } from './config.js';
 import authSessionPlugin from './modules/auth/auth-session.plugin.js';
 import serverEventsPlugin from './modules/server-events/server-events.plugin.js';
