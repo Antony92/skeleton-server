@@ -44,7 +44,6 @@ export const serverEventsPluginImpl: FastifyPluginAsync = async (server) => {
   };
   server.decorate('sseClients', sseClients);
   server.addHook('onClose', () => clients.clear());
-  return;
 };
 
 export const serverEventsPlugin = fp(serverEventsPluginImpl, {
